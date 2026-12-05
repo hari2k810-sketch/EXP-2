@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |HARIHARAN T | **Reg. No.:** |26009013 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 05-12-2026| **Batch / Section:** |26ODJ121 |
 
 ---
 
@@ -55,8 +55,10 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
 ## CIRCUIT DIAGRAM
+<img width="997" height="600" alt="OCC" src="https://github.com/user-attachments/assets/5f6c2fac-15ca-456c-99d9-4c53625b6380" />
 
-*[ Insert the circuit diagram here ]*
+<img width="746" height="1061" alt="LCC" src="https://github.com/user-attachments/assets/0e937f8f-272c-4135-9395-51409957be99" />
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -66,13 +68,15 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+<img width="1296" height="755" alt="OPEN CIRCUIT" src="https://github.com/user-attachments/assets/de47591e-c713-423d-8828-df97d9d99943" />
+
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+<img width="1679" height="782" alt="LOAD CIRCUIT" src="https://github.com/user-attachments/assets/d9617f5b-1e5c-4770-b283-a8cf40e59eb0" />
+
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -114,13 +118,15 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="765" height="365" alt="OPEN GRAPH" src="https://github.com/user-attachments/assets/2d6e2030-f22a-4a2a-896e-23919f1bdaa6" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="1679" height="566" alt="LOAD GRAPH" src="https://github.com/user-attachments/assets/29fb5f5b-6692-4375-afe4-2d1a69a59b4e" />
+
 
 **Figure 5:** Load characteristics
 
