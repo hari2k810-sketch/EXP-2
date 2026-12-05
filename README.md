@@ -64,7 +64,6 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## SIMULATION USING VIRTUAL LAB (IIT ROORKEE)
 
-Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee) D.C. machine experiment and paste screenshots showing the circuit, meter readings and plotted characteristics.
 
 ### A. Open circuit test – simulation
 
