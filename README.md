@@ -84,7 +84,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-| S. No. | Field current If (A) | Generated EMF Eg (V) |
+| S. No. |Generated EMF Eg (V)| Field current If (A)   |
 |:---:|:---:|:---:|
 | 1 |115 |0.16 |
 | 2 |120 |0.18 |
